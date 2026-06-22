@@ -2,7 +2,7 @@
 
 # daxiang
 
-**Full-stack Engineer for business systems, admin platforms, and AI-assisted workflows**
+**Full-stack engineer building business systems, admin platforms, and practical AI workflows**
 
 <p>
   <a href="https://github.com/daxiangme?tab=repositories">
@@ -10,30 +10,31 @@
   </a>
   <img src="https://img.shields.io/badge/Java-Spring%20Boot-0f766e?style=for-the-badge&logo=springboot&logoColor=white" alt="Java Spring Boot" />
   <img src="https://img.shields.io/badge/Vue-TypeScript-2563eb?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue TypeScript" />
+  <img src="https://img.shields.io/badge/SQL-Redis-ef4444?style=for-the-badge&logo=redis&logoColor=white" alt="SQL Redis" />
   <img src="https://img.shields.io/badge/AI-Workflow%20Engineering-7c3aed?style=for-the-badge" alt="AI Workflow Engineering" />
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&center=true&vCenter=true&width=780&lines=Designing+systems+for+real+business+workflows;Building+admin+platforms+that+stay+maintainable;Connecting+backend%2C+frontend%2C+data%2C+and+AI+tools" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&center=true&vCenter=true&width=780&lines=Turning+business+rules+into+usable+systems;Building+admin+platforms+that+stay+maintainable;Connecting+backend%2C+frontend%2C+data%2C+and+AI+tools" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## Profile
+## About
 
-I build software around real operational work: backend services, admin platforms, data models, permission systems, workflow states, and the tools that help teams run complicated business processes with less friction.
+I build software for real operational work: backend services, admin platforms, permission models, workflow states, data-heavy pages, and internal tools that help teams run business processes with less friction.
 
-My preferred kind of system is clear on the surface and strict underneath: understandable UI, stable APIs, explicit data rules, traceable permissions, and changes that can be verified.
+I like systems that are clear on the surface and strict underneath: readable UI, stable APIs, explicit data rules, traceable permissions, and changes that can be verified when business logic evolves.
 
 ---
 
-## What I Build
+## Focus Areas
 
-| Area | Focus |
+| Area | What I Work On |
 | --- | --- |
-| Business Systems | Order flows, resource management, permissions, menus, roles, and operational dashboards |
+| Business Systems | Order flows, resource management, role/menu/permission models, operational dashboards |
 | Backend Engineering | Java, Spring Boot, modular services, transactional correctness, API contracts |
-| Admin Frontend | Vue 3, TypeScript, dense management pages, clear feedback, maintainable components |
+| Admin Frontend | Vue 3, TypeScript, Vite, dense management pages, maintainable components |
 | Data Layer | SQL design, schema evolution, Redis usage, readable queries, migration safety |
 | AI Workflows | AI-assisted development, internal automation, agent-friendly business capabilities |
 
@@ -42,12 +43,12 @@ My preferred kind of system is clear on the surface and strict underneath: under
 ## Engineering Map
 
 ```txt
-Product Thinking  turn business rules into usable workflows
-Architecture      keep module boundaries clear and contracts stable
-Backend           make APIs predictable, secure, and transactionally safe
-Frontend          make complex pages fast to read and hard to misuse
-Database          keep schema, SQL, and state changes explicit
-AI Tools          use AI to improve delivery without hiding the system
+Business rules  => explicit workflows
+Architecture    => clear module boundaries and stable contracts
+Backend         => predictable APIs, security, and transactional safety
+Frontend        => dense pages that are fast to read and hard to misuse
+Data            => explicit schemas, queries, and state changes
+AI tools        => practical automation without hiding the system
 ```
 
 ---
@@ -62,14 +63,15 @@ AI Tools          use AI to improve delivery without hiding the system
 
 ---
 
-## Public Projects
+## Featured Projects
 
-| Project | Description |
-| --- | --- |
-| [fnk-server](https://github.com/daxiangme/fnk-server) | Spring Boot and Naive UI based admin scaffold for backend and frontend systems |
-| [vvts-h5](https://github.com/daxiangme/vvts-h5) | Mobile H5 template based on Vite, Vue 3, TypeScript, Vant, Tailwind CSS, Axios, and rem adaptation |
-| [naive-admin](https://github.com/daxiangme/naive-admin) | Admin template based on Vue 3, Vite, TypeScript, Naive UI, and UnoCSS |
-| [springboot-upload](https://github.com/daxiangme/springboot-upload) | Spring Boot file upload service |
+| Project | Type | Highlights |
+| --- | --- | --- |
+| [fnk-server](https://github.com/daxiangme/fnk-server) | Full-stack admin scaffold | Spring Boot 3, Java 17, Vue 3, TypeScript, permissions, code generation |
+| [vvts-h5](https://github.com/daxiangme/vvts-h5) | Mobile H5 template | Vite, Vue 3, TypeScript, Vant, Tailwind CSS, Axios, rem adaptation |
+| [nacos-dm-database-plugin](https://github.com/daxiangme/nacos-dm-database-plugin) | Database compatibility plugin | Nacos 3.1.2 support for Dameng DM8 deployment scenarios |
+| [naive-admin](https://github.com/daxiangme/naive-admin) | Admin UI template | Vue 3, Vite, TypeScript, Naive UI, UnoCSS, theme and layout work |
+| [time-zone-switcher](https://github.com/daxiangme/time-zone-switcher) | macOS utility | Menu bar app for temporary system time zone switching and restore flows |
 
 ---
 
