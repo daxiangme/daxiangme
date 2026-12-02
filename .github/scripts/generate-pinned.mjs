@@ -38,29 +38,34 @@ function escapeXml(str = '') {
     .replace(/'/g, '&apos;');
 }
 
-// 按中英文视觉宽度精准折行（最多 2 行，超出自动省略号）
+// 按英文单词与中文单字精准折行，避免截断英文单词
 function wrapText(text = 'No description provided.', maxUnits = 33, maxLines = 2) {
   const clean = text.replace(/\s+/g, ' ').trim();
+  // 把连续英文/数字/符号作为整体，中文和空格单独切分
+  const tokens = clean.match(/[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]|[^\s\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]+|\s+/g) || [];
+  const tokenWidth = (t) =>
+    [...t].reduce((sum, ch) => sum + (/[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]/.test(ch) ? 1.0 : 0.56), 0);
+
   const lines = [];
   let current = '';
   let units = 0;
 
-  for (const ch of clean) {
-    const w = /[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]/.test(ch) ? 1.0 : 0.56;
-    if (units + w > maxUnits) {
+  for (const token of tokens) {
+    const w = tokenWidth(token);
+    if (units + w > maxUnits && current.trim()) {
       if (lines.length === maxLines - 1) {
         lines.push(current.trimEnd() + '…');
         return lines;
       }
       lines.push(current.trimEnd());
-      current = ch;
-      units = w;
+      current = token.trimStart();
+      units = tokenWidth(current);
     } else {
-      current += ch;
+      current += token;
       units += w;
     }
   }
-  if (current) lines.push(current.trimEnd());
+  if (current.trim()) lines.push(current.trimEnd());
   return lines;
 }
 
