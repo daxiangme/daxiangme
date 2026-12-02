@@ -1,0 +1,118 @@
+<svg width="100%" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <clipPath id="left-clip">
+      <rect x="0" y="0" width="586" height="280" rx="24" />
+    </clipPath>
+    
+    <clipPath id="right-clip">
+      <rect x="614" y="0" width="586" height="280" rx="24" />
+    </clipPath>
+
+    
+    <filter id="bento-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="65" />
+    </filter>
+
+    
+    <linearGradient id="glass-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" />
+    </linearGradient>
+
+    
+    <linearGradient id="ai-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.35" />
+    </linearGradient>
+
+    
+    <linearGradient id="title-silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#A1A1AA" />
+    </linearGradient>
+
+    
+    <linearGradient id="title-ai" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#93C5FD" />
+      <stop offset="50%" stop-color="#C4B5FD" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sf {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    .pulse {
+      animation: breathe 8s ease-in-out infinite alternate;
+    }
+    @keyframes breathe {
+      0% { opacity: 0.25; transform: scale(1); }
+      100% { opacity: 0.45; transform: scale(1.08); }
+    }
+  </style>
+
+  
+  <g clip-path="url(#left-clip)">
+    <rect x="0" y="0" width="586" height="280" fill="#0B0B0E" />
+    
+    <circle cx="520" cy="40" r="140" fill="#52525B" opacity="0.22" filter="url(#bento-glow)" />
+
+    
+    <rect x="36" y="34" width="136" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+    <text x="104" y="51" text-anchor="middle" fill="#A1A1AA" font-size="11" font-weight="600" letter-spacing="1.5" class="sf">2017 — PRE-AI</text>
+
+    
+    <text x="36" y="102" fill="url(#title-silver)" font-size="28" font-weight="700" letter-spacing="0.5" class="sf">工程底座</text>
+
+    
+    <circle cx="42" cy="144" r="3" fill="#A1A1AA" />
+    <text x="58" y="149" fill="#F4F4F5" font-size="15" font-weight="600" class="sf">全链路交付</text>
+    <text x="148" y="149" fill="#A1A1AA" font-size="15" font-weight="400" class="sf">产品定义、项目管理到 0→1 上线</text>
+
+    
+    <circle cx="42" cy="186" r="3" fill="#A1A1AA" />
+    <text x="58" y="191" fill="#F4F4F5" font-size="15" font-weight="600" class="sf">技术纵深</text>
+    <text x="148" y="191" fill="#A1A1AA" font-size="15" font-weight="400" class="sf">Java / Vue 全栈、ToB &amp; ToC、小程序 / H5</text>
+
+    
+    <circle cx="42" cy="228" r="3" fill="#A1A1AA" />
+    <text x="58" y="233" fill="#F4F4F5" font-size="15" font-weight="600" class="sf">运维闭环</text>
+    <text x="148" y="233" fill="#A1A1AA" font-size="15" font-weight="400" class="sf">独立完成服务器部署与线上稳定性保障</text>
+  </g>
+  <rect x="0.75" y="0.75" width="584.5" height="278.5" rx="23.25" stroke="url(#glass-border)" stroke-width="1.5" />
+
+  
+  <g clip-path="url(#right-clip)">
+    <rect x="614" y="0" width="586" height="280" fill="#0B0B0E" />
+    
+    <circle class="pulse" cx="1140" cy="50" r="150" fill="#6366F1" filter="url(#bento-glow)" />
+    <circle class="pulse" cx="720" cy="260" r="130" fill="#06B6D4" filter="url(#bento-glow)" />
+
+    
+    <rect x="650" y="34" width="132" height="26" rx="13" fill="#6366F1" fill-opacity="0.15" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1" />
+    <text x="716" y="51" text-anchor="middle" fill="#C7D2FE" font-size="11" font-weight="600" letter-spacing="1.5" class="sf">NOW — AI ERA</text>
+
+    
+    <text x="650" y="102" fill="url(#title-ai)" font-size="28" font-weight="700" letter-spacing="0.5" class="sf">生产力跃迁</text>
+
+    
+    <circle cx="656" cy="144" r="3" fill="#818CF8" />
+    <text x="672" y="149" fill="#F4F4F5" font-size="15" font-weight="600" class="sf">开发范式</text>
+    <text x="762" y="149" fill="#D4D4D8" font-size="15" font-weight="400" class="sf">全面实践 Vibe Coding 与 OPC（一人公司）</text>
+
+    
+    <circle cx="656" cy="186" r="3" fill="#38BDF8" />
+    <text x="672" y="191" fill="#F4F4F5" font-size="15" font-weight="600" class="sf">语言无关</text>
+    <text x="762" y="191" fill="#D4D4D8" font-size="15" font-weight="400" class="sf">打破语言与形态边界，只对最终交付负责</text>
+
+    
+    <circle cx="656" cy="228" r="3" fill="#C084FC" />
+    <text x="672" y="233" fill="#F4F4F5" font-size="15" font-weight="600" class="sf">核心理念</text>
+    <text x="762" y="233" fill="#D4D4D8" font-size="15" font-weight="400" class="sf">表层极简低摩擦，底层严谨可演进</text>
+  </g>
+  <rect x="614.75" y="0.75" width="584.5" height="278.5" rx="23.25" stroke="url(#ai-border)" stroke-width="1.5" />
+</svg>
