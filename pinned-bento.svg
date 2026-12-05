@@ -1,0 +1,93 @@
+<svg width="100%" viewBox="0 0 1200 356" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="clip-0"><rect x="0" y="0" width="586" height="166" rx="24" /></clipPath>
+    <clipPath id="clip-1"><rect x="614" y="0" width="586" height="166" rx="24" /></clipPath>
+    <clipPath id="clip-2"><rect x="0" y="190" width="586" height="166" rx="24" /></clipPath>
+    <clipPath id="clip-3"><rect x="614" y="190" width="586" height="166" rx="24" /></clipPath>
+    <filter id="card-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="55" />
+    </filter>
+    <linearGradient id="glass-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sf {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+  </style>
+  
+      <g clip-path="url(#clip-0)">
+        <rect x="0" y="0" width="586" height="166" fill="#0B0B0E" />
+        <circle cx="546" cy="20" r="110" fill="#41b883" opacity="0.18" filter="url(#card-glow)" />
+
+        <text x="32" y="44" fill="#F4F4F5" font-size="19" font-weight="600" letter-spacing="-0.2" class="sf">fnk-server</text>
+        
+        <rect x="490" y="24" width="68" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+        <text x="524" y="40" text-anchor="middle" fill="#D4D4D8" font-size="12" font-weight="500" class="sf">★ 109</text>
+
+        <text x="32" y="78" fill="#A1A1AA" font-size="14" font-weight="400" class="sf">中后台服务端&amp;前端脚手架Springboot&amp;NaiveUi&amp;element-plus</text>
+        
+
+        <circle cx="38" cy="134" r="4.5" fill="#41b883" />
+        <text x="51" y="138" fill="#D4D4D8" font-size="12.5" font-weight="500" class="sf">Vue</text>
+        <text x="554" y="138" text-anchor="end" fill="#52525B" font-size="12" font-weight="500" class="sf">GitHub ↗</text>
+      </g>
+      <rect x="0.75" y="0.75" width="584.5" height="164.5" rx="23.25" stroke="url(#glass-border)" stroke-width="1.5" />
+
+      <g clip-path="url(#clip-1)">
+        <rect x="614" y="0" width="586" height="166" fill="#0B0B0E" />
+        <circle cx="1160" cy="20" r="110" fill="#41b883" opacity="0.18" filter="url(#card-glow)" />
+
+        <text x="646" y="44" fill="#F4F4F5" font-size="19" font-weight="600" letter-spacing="-0.2" class="sf">vvts-h5</text>
+        
+        <rect x="1104" y="24" width="68" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+        <text x="1138" y="40" text-anchor="middle" fill="#D4D4D8" font-size="12" font-weight="500" class="sf">★ 25</text>
+
+        <text x="646" y="78" fill="#A1A1AA" font-size="14" font-weight="400" class="sf">基于Vite+Vue3+Ts+Vant4+Tailwind CSS+Axios+rem适配+Font</text>
+        <text x="646" y="100" fill="#A1A1AA" font-size="14" font-weight="400" class="sf">Awesome的H5移动端项目模板</text>
+
+        <circle cx="652" cy="134" r="4.5" fill="#41b883" />
+        <text x="665" y="138" fill="#D4D4D8" font-size="12.5" font-weight="500" class="sf">Vue</text>
+        <text x="1168" y="138" text-anchor="end" fill="#52525B" font-size="12" font-weight="500" class="sf">GitHub ↗</text>
+      </g>
+      <rect x="614.75" y="0.75" width="584.5" height="164.5" rx="23.25" stroke="url(#glass-border)" stroke-width="1.5" />
+
+      <g clip-path="url(#clip-2)">
+        <rect x="0" y="190" width="586" height="166" fill="#0B0B0E" />
+        <circle cx="546" cy="210" r="110" fill="#F05138" opacity="0.18" filter="url(#card-glow)" />
+
+        <text x="32" y="234" fill="#F4F4F5" font-size="19" font-weight="600" letter-spacing="-0.2" class="sf">time-zone-switcher</text>
+        
+        <rect x="490" y="214" width="68" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+        <text x="524" y="230" text-anchor="middle" fill="#D4D4D8" font-size="12" font-weight="500" class="sf">★ 5</text>
+
+        <text x="32" y="268" fill="#A1A1AA" font-size="14" font-weight="400" class="sf">A macOS menu bar app to temporarily switch system time</text>
+        <text x="32" y="290" fill="#A1A1AA" font-size="14" font-weight="400" class="sf">zones and restore them later. 一款 macOS 菜单栏应用，用于临时…</text>
+
+        <circle cx="38" cy="324" r="4.5" fill="#F05138" />
+        <text x="51" y="328" fill="#D4D4D8" font-size="12.5" font-weight="500" class="sf">Swift</text>
+        <text x="554" y="328" text-anchor="end" fill="#52525B" font-size="12" font-weight="500" class="sf">GitHub ↗</text>
+      </g>
+      <rect x="0.75" y="190.75" width="584.5" height="164.5" rx="23.25" stroke="url(#glass-border)" stroke-width="1.5" />
+
+      <g clip-path="url(#clip-3)">
+        <rect x="614" y="190" width="586" height="166" fill="#0B0B0E" />
+        <circle cx="1160" cy="210" r="110" fill="#dea584" opacity="0.18" filter="url(#card-glow)" />
+
+        <text x="646" y="234" fill="#F4F4F5" font-size="19" font-weight="600" letter-spacing="-0.2" class="sf">ShellAX</text>
+        
+        <rect x="1104" y="214" width="68" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+        <text x="1138" y="230" text-anchor="middle" fill="#D4D4D8" font-size="12" font-weight="500" class="sf">★ 22</text>
+
+        <text x="646" y="268" fill="#A1A1AA" font-size="14" font-weight="400" class="sf">Cross-platform SSH terminal with SFTP, SQL databases</text>
+        <text x="646" y="290" fill="#A1A1AA" font-size="14" font-weight="400" class="sf">(including Dameng), Redis, Docker, and AI controls. 跨平台…</text>
+
+        <circle cx="652" cy="324" r="4.5" fill="#dea584" />
+        <text x="665" y="328" fill="#D4D4D8" font-size="12.5" font-weight="500" class="sf">Rust</text>
+        <text x="1168" y="328" text-anchor="end" fill="#52525B" font-size="12" font-weight="500" class="sf">GitHub ↗</text>
+      </g>
+      <rect x="614.75" y="190.75" width="584.5" height="164.5" rx="23.25" stroke="url(#glass-border)" stroke-width="1.5" />
+</svg>
